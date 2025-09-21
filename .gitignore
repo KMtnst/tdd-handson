@@ -22,3 +22,55 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Common
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-*
+tmp/
+.env
+
+# Rust
+/by_rust/*/target/
+/by_rust/*/*/target/
+**/*.rs.bk
+Cargo.lock
+!Cargo.lock
+*.pdb
+
+# Go
+/by_go/*/bin/
+/by_go/*/pkg/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/by_go/*/.idea/
+/by_go/*/vendor/
+/by_go/**/*.test
+/by_go/**/*.out
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+/by_python/**/env/
+/by_python/**/venv/
+/by_python/**/.env/
+/by_python/**/.venv/
+/by_python/**/__pypackages__/
+/by_python/**/.pytest_cache/
+*.egg-info/
+*.egg
+.coverage
+htmlcov/
+.tox/
+.nox/
